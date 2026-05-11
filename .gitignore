@@ -17,3 +17,8 @@ script/env.sh
 DerivedData/
 
 /Masonry.xcworkspace/xcshareddata/Masonry.xccheckout
+
+# Swift Package Manager
+.build/
+.swiftpm/
+Package.resolved
