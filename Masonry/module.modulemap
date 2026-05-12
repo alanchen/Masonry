@@ -1,0 +1,7 @@
+module Masonry {
+    umbrella header "Masonry.h"
+
+    private header "MASConstraint+Private.h"
+
+    export *
+}
